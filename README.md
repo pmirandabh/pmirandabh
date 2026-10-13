@@ -1,227 +1,84 @@
 # Olá, eu sou Paulo Henrique Miranda 👋
 
-### Project Analyst | CRM & Revenue Operations | Power BI | AI Automation | Business Intelligence
+### RevOps & Automação com IA | CRM · Power BI · n8n · OpenAI
+
+Construo, junto com IA, os sistemas que transformam a operação comercial em decisão: auditoria de todas as ligações, análise diária do funil e dashboards que a diretoria usa de verdade.
 
 ---
 
-## 🚀 Sobre Mim
+## 🚀 Sobre mim
 
-Sou Analista de Projetos com experiência em CRM, Business Intelligence, Inteligência Artificial aplicada a negócios, automação de processos e integração de sistemas.
+Atuo com Revenue Operations em uma SaaS B2B (grupo Vela LatAm), conectando CRM, telefonia, marketing e atendimento e colocando IA para trabalhar em cima desses dados.
 
-Minha atuação é focada em transformar dados e processos em soluções escaláveis para áreas comerciais, atendimento e operações, utilizando CRM, Power BI, APIs, automações e Inteligência Artificial para apoiar tomadas de decisão e aumentar a eficiência operacional.
+Comecei na empresa treinando clientes na implantação do sistema e passei por seis funções até chegar a RevOps. Minha base anterior em suporte a sistemas e infraestrutura me ajuda a falar a língua de TI e a de vendas.
 
-Ao longo da minha trajetória participei da implantação, integração, automação e análise de plataformas como CRM, Service Desk, Telefonia, Marketing Digital e Business Intelligence, sempre conectando tecnologia e negócio.
+**Como trabalho:** desenho a arquitetura (n8n, APIs, SQL, OpenAI) e construo em parceria com IA (Claude Code, Cursor), validando regras de negócio e qualidade dos dados antes de ir para produção. Prototipo em Docker (PostgreSQL) e migro para a infraestrutura oficial da empresa (MySQL, em servidor AWS).
 
 ---
 
-## 🎓 Certificações em Destaque
+## 📌 Projetos em destaque
 
-### Inteligência Artificial
+### 📞 [AI Call Performance Analytics](https://github.com/pmirandabh/ai-call-performance-analytics) (CallAudit)
 
-* Databricks Accredited Generative AI Fundamentals
-* Google Antigravity Full Stack
+Auditoria e coaching comercial com IA: captura as ligações da telefonia, transcreve, avalia cada chamada qualificada (a partir de 60 segundos) e consolida o desempenho de cada atendente nos fechamentos diário, semanal e mensal, com dashboards em Power BI.
 
-### Dados & Analytics
+- **Resultado:** cobertura de 100% das ligações qualificadas (~3,9 mil por mês, de ~25 mil atendidas), com feedback no mesmo dia e cerca de 324 horas mensais de auditoria manual economizadas.
+- **Decisão de projeto:** uma triagem antes da IA reduziu o custo de processamento em cerca de 85%.
+- **Stack:** API4Com · n8n Cloud · MySQL · OpenAI Whisper · GPT-4o-mini · Node.js · Power BI
+- **Status:** em produção, de forma agendada e autônoma.
 
-* Microsoft Power BI Data Analyst Professional Certificate
-* Microsoft Power BI Data Analyst
-* Microsoft PL-300 Exam Preparation and Practice
+### 🤖 [CRM AI Performance Auditor](https://github.com/pmirandabh/crm-ai-performance-auditor) (SalesAudit)
 
-### Gestão de Projetos
+Auditoria noturna de cada negócio em aberto no CRM (~500 por noite): score de 0 a 100 por negócio, vendedor e funil, alertas de risco, plano de recuperação e um chat de IA para apoiar a decisão do gestor. A IA trabalha dentro de um teto de regras para não extrapolar.
 
-* Google Project Management Professional Certificate
-* PMI São Paulo – Universidia do 22º SIGP
+- **Stack:** Ploomes (API REST) · n8n · Next.js · React · TypeScript · MySQL · IA generativa
 
-### Processos & Automação
+### 📊 [Sales & Marketing Performance Analytics](https://github.com/pmirandabh/sales-and-marketing-performance-analytics)
 
-* Pipefy Process Engineer Certification
-* Pipefy Integrations & API Certification
-* Pipefy Process Implementation Certification
+Dashboards executivos em Power BI com os KPIs diários de SDR, Closer e Marketing: conversão de leads, performance da equipe e acompanhamento de metas.
 
-### CRM & Revenue Operations
+- **Stack:** Power BI · Power Query · DAX
 
-* Formação para Implementação do Ploomes
-* Integração Ploomes + Neppo
-* RD Station CRM na Prática
-* PEACE – Metodologia para Gestão de Vendas
+### 🔧 Em andamento
+
+Reescrita do CallAudit de n8n para código (Node.js, TypeScript e Next.js), com agendador próprio, recuperação automática de falhas, login com 2FA e testes automatizados. Em validação, ainda sem substituir a versão em produção.
+
+> Por confidencialidade, os repositórios documentam as soluções com dados, valores e informações internas removidos ou mascarados. O código-fonte não é público.
 
 ---
 
 ## 🛠️ Competências
 
-### Business Intelligence & Dados
+| Área | Principais |
+|---|---|
+| **Revenue Operations** | CRM e governança, pipeline, lead management, indicadores comerciais, OKRs |
+| **IA e automação** | Agentes de IA, OpenAI, Claude, Prompt Engineering, MCP, n8n, APIs REST, Webhooks |
+| **BI e dados** | Power BI, DAX, Power Query, SQL, MySQL, PostgreSQL, Data Modeling, ETL |
+| **Desenvolvimento com IA** | Node.js, TypeScript, Next.js, Docker, Git, deploy em servidor AWS |
+| **Gestão** | Gestão de projetos, Scrum, gestão da mudança, mapeamento de processos |
 
-* Power BI
-* DAX
-* Power Query
-* SQL
-* Data Analysis
-* Data Modeling
-* Data Visualization
-* ETL
-
-### CRM & Revenue Operations
-
-* CRM Management
-* Sales Operations
-* Pipeline Management
-* Customer Journey
-* Lead Management
-* Governança de CRM
-* Revenue Operations
-
-### Automação & Integrações
-
-* n8n
-* APIs REST
-* Webhooks
-* Integrações de Sistemas
-* Workflow Automation
-* Process Automation
-
-### Inteligência Artificial
-
-* Generative AI
-* AI Agents
-* Prompt Engineering
-* Claude Code
-* MCP (Model Context Protocol)
-* AI Analytics
-* AI for Business
-
-### Gestão
-
-* Gestão de Projetos
-* Metodologias Ágeis
-* Scrum
-* Gestão da Mudança
-* Melhoria Contínua
-* Mapeamento de Processos
+**Plataformas:** Ploomes · Movidesk · RD Station · Pipefy · API4Com · Databricks · Microsoft Excel
 
 ---
 
-## 🏆 Principais Plataformas com as quais já trabalhei
+## 🎓 Certificações
 
-* Ploomes CRM
-* Movidesk
-* RD Station
-* Pipefy
-* Power BI
-* n8n
-* PostgreSQL
-* API4Com
-* OpenAI
-* Databricks
-* Claude
-* Cursor
-* GitHub
-* Microsoft Excel
+- **IA:** Databricks Accredited Generative AI Fundamentals · Google Antigravity Full Stack
+- **Dados:** Microsoft Power BI Data Analyst · Preparação para o exame PL-300
+- **Gestão:** Google Project Management Professional Certificate · PMI São Paulo (Universidia do 22º SIGP)
+- **Processos e automação:** Pipefy (Process Engineer, Integrations & API, Process Implementation)
+- **CRM e vendas:** Implantação do Ploomes · Integração Ploomes + Neppo · RD Station CRM na Prática · PEACE (gestão de vendas)
 
 ---
 
-## 📌 Projetos em Destaque
+## 📚 Estudando agora
 
-### 🤖 CRM AI Performance Auditor
-
-Sistema inteligente de auditoria comercial desenvolvido para avaliar negócios, vendedores e funis de vendas utilizando Inteligência Artificial.
-
-**Tecnologias utilizadas:**
-
-* Next.js
-* TypeScript
-* PostgreSQL
-* n8n
-* IA Generativa
-
-**Principais funcionalidades:**
-
-* Score por negócio
-* Score por vendedor
-* Score geral do funil
-* Identificação de gargalos
-* Recomendações geradas por IA
-* Dashboard executivo
-* Chat inteligente para suporte à decisão
-
----
-
-### 📞 AI Call Performance Analytics
-
-Plataforma de monitoria automática de ligações utilizando Inteligência Artificial para avaliação de qualidade e coaching de SDRs.
-
-**Tecnologias utilizadas:**
-
-* API4Com
-* OpenAI Whisper
-* GPT-4o-mini
-* PostgreSQL
-* Power BI
-* n8n
-
-**Principais funcionalidades:**
-
-* Transcrição automática
-* Avaliação de ligações
-* Feedback individual
-* Coaching automatizado
-* Dashboards gerenciais
-* Relatórios consolidados
-
----
-
-### 📊 Sales & Marketing Performance Analytics
-
-Projeto de Business Intelligence desenvolvido para acompanhamento integrado dos resultados de Marketing e Vendas.
-
-**Tecnologias utilizadas:**
-
-* Power BI
-* Power Query
-* DAX
-
-**Principais funcionalidades:**
-
-* Indicadores comerciais
-* Indicadores de marketing
-* Conversão de leads
-* Performance da equipe
-* Acompanhamento de metas
-* Dashboards executivos
-
----
-
-## 📚 Atualmente Estudando
-
-* Inteligência Artificial aplicada a negócios
-* Agentes de IA
-* Claude Code
-* MCP (Model Context Protocol)
-* Arquitetura de soluções com IA
-* Engenharia de Prompt
-* Automações avançadas com n8n
-
----
-
-## 🎯 Áreas de Interesse
-
-* Inteligência Artificial
-* CRM & Revenue Operations
-* Business Intelligence
-* Analytics
-* Martech
-* Sales Tech
-* Automação de Processos
-* Gestão de Projetos
-* Transformação Digital
+Agentes de IA · Claude Code · MCP (Model Context Protocol) · arquitetura de soluções com IA · automações avançadas com n8n
 
 ---
 
 ## 🌎 Contato
 
-💼 LinkedIn
-[www.linkedin.com/in/pmirandabh](http://www.linkedin.com/in/pmirandabh)
+💼 [LinkedIn](https://www.linkedin.com/in/pmirandabh/) &nbsp;|&nbsp; 📍 Belo Horizonte, MG – Brasil
 
-💻 GitHub
-[www.github.com/pmirandabh](http://www.github.com/pmirandabh)
-
-📍 Belo Horizonte, MG - Brasil
+Quer trocar ideia sobre IA aplicada a vendas e RevOps? Me chame por mensagem no LinkedIn.
