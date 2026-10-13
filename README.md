@@ -1,4 +1,4 @@
-# Olá, eu sou Paulo Henrique Miranda 👋
+# Olá, eu sou Paulo Henrique de Miranda 👋
 
 ### RevOps & Automação com IA | CRM · Power BI · n8n · OpenAI
 
